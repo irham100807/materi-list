@@ -1,0 +1,98 @@
+# ========================================================================================================================
+
+# halo  di sini saya akan belajar tentang list 
+# list adalah sebuah kumpulan data
+# untuk penulisan list menggunakan kurung siku []
+
+# ========================================================================================================================
+print('\n')
+
+macam_macam_method=['| Nama method |        Fungsi method                  |','_'*55,'| append()    | menambahkan item ke akhir list        |','| insert ()   | menambahkan item sesuai index         |','| extend()    | menambahkan semua item dari list lain |','| pop()       | menghapus seusai index                |','| remove()    | menghapus sesuai nama item            |','| clear()     | menghapus semua item                  |','| index()     | mencari index                         |','| count()     | menghitung berapa kali item muncul    |','| sort()      | mengurutkan dari kecil  ke besar      |','| reverse()   | membalikan no uruts                   |','| copy()      | meng copy dari list tsb               |']
+
+
+print('='*55)
+for i in macam_macam_method:
+    print(i)
+print('='*55)
+
+
+
+
+print('\n')
+
+
+
+# ========================================================================================================================
+
+# contoh pembuatan list:
+
+peralatan_camping=['GPS','Tenda','Sleaping bag','Senter']
+
+# ========================================================================================================================
+
+# cara menampilkan list di output
+
+print(peralatan_camping)
+
+# =======================================================================================================================
+
+# disini kita bisa mengambil / memilih salah satu dari list tsb menggunakan index
+# index di mulai dari 0
+# jadi item ke satu di dalam list adalah index 0 dan seterus nya
+
+# ==========================================================================================================================
+print('\n')
+# contoh mengambil satu item di dalam list:
+
+print(peralatan_camping[2])
+
+# ==========================================================================================================================
+print('\n')
+
+# disini kita bisa mengganti item di dalam list 
+
+peralatan_camping[2]='Air minum'
+
+print(peralatan_camping[2])
+
+# ==========================================================================================================================
+print('\n')
+
+# disini juga kita bisa menambahkan item ke dalam list menggunakan append()
+
+peralatan_camping.append('Handphone')
+
+print(peralatan_camping)
+
+# ==========================================================================================================================
+print('\n')
+
+# disini juga kita bisa menambahkan item ke dalam list dengan mengatur urutan nya menggunakan insert()
+# cara penggunaan nya adalah 
+# ist.insert(nomor index, nama item)
+
+peralatan_camping.insert(0,'Pisau')
+
+print(peralatan_camping)
+
+# ==========================================================================================================================
+print('\n')
+
+# kita juga dapat menghapus item dari sebuah list menggunakan remove()
+# penggunaan remove() harus menulis nama item yang ingin di hapus contoh
+
+peralatan_camping.remove('GPS')
+
+print(peralatan_camping)
+
+# ==========================================================================================================================
+print('\n')
+
+# kita juga dapat menghapus item dari sebuah list menggunakan pop()
+# penggunaan pop() harus menulis index yang ingin di hapus contoh
+
+
+peralatan_camping.pop(0)
+
+print(peralatan_camping)
+print('\n')
